@@ -77,3 +77,10 @@ p {
     line-height: 1.6;
     max-width: 320px;
 }
+.game-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
